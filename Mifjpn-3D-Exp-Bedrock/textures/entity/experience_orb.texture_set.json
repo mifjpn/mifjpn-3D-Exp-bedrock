@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "experience_orb",
+    "metalness_emissive_roughness": "experience_orb_mer",
+    "normal": "experience_orb_normal"
+  }
+}

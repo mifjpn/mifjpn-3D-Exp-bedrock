@@ -1,0 +1,54 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.xp_orb_3d.float_spin": {
+      "loop": true,
+      "bones": {
+        "float_rig": {
+          "position": [
+            "math.sin(query.life_time * 145.0 + query.Variant * 37.0) * 0.65",
+            "math.sin(query.life_time * 210.0 + query.Variant * 53.0) * 1.15 + 0.55",
+            "math.cos(query.life_time * 162.0 + query.Variant * 29.0) * 0.65"
+          ],
+          "scale": "0.86 + math.sin(query.life_time * 260.0) * 0.06"
+        },
+        "core_nucleus": {
+          "rotation": [
+            "query.life_time * -195.0",
+            "query.life_time * 240.0",
+            "query.life_time * 130.0"
+          ],
+          "scale": "0.94 + math.sin(query.life_time * 420.0) * 0.10"
+        },
+        "outer_crystal_a": {
+          "rotation": [
+            "query.life_time * 110.0",
+            "query.life_time * 155.0",
+            "math.sin(query.life_time * 180.0) * 18.0"
+          ]
+        },
+        "outer_crystal_b": {
+          "rotation": [
+            "query.life_time * -125.0",
+            "query.life_time * -140.0",
+            "math.cos(query.life_time * 170.0) * 20.0"
+          ]
+        },
+        "gyro_ring": {
+          "rotation": [
+            "math.sin(query.life_time * 140.0) * 28.0",
+            "query.life_time * -220.0",
+            "math.cos(query.life_time * 135.0) * 24.0"
+          ]
+        },
+        "orbit_hub": {
+          "rotation": [
+            "math.sin(query.life_time * 95.0) * 16.0",
+            "query.life_time * 275.0",
+            "math.cos(query.life_time * 110.0) * 16.0"
+          ]
+        }
+      }
+    }
+  }
+}

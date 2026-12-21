@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Experience Orbs PBR (Bedrock)",
+    "description": "3D Polyhedral Emerald-Gold XP Crystals, Lissajous Orbital Sway & Emissive PBR Cores for Bedrock 26.0+",
+    "uuid": "8e273a31-6a56-5b3e-a9db-7432ab08594a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "42cd3a47-5b63-5ef0-81ff-2ed5eb8e4ad5",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:xp_orb",
+      "materials": {
+        "default": "entity_alphablend"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_exp/exp_crystal_3d"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.xp_orb_3d"
+      },
+      "animations": {
+        "float_spin": "animation.mifjpn.xp_orb_3d.float_spin"
+      },
+      "scripts": {
+        "animate": [
+          "float_spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.mifjpn.xp_orb_3d"
+      ]
+    }
+  }
+}
