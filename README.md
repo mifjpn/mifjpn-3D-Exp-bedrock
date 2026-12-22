@@ -8,8 +8,6 @@
 
 Procedural **3D Polyhedral Experience Crystal Entity & Emissive PBR Overlay (`Mifjpn-3D-Exp-Bedrock.mcpack`)** engineered for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者モデルを使用せず、3軸リサージュ浮遊揺らぎ＋逆回転する多面体エメラルド結晶ケージ・白熱コア・非対称衛星シャードで構成された統合版ネイティブ `minecraft:xp_orb` 3Dジオメトリと、立体法線（`_normal`）・高輝度発光（`_mer`）テクスチャ一式を `NumPy` + `Pillow` から完全自動合成する立体経験値オーブ PBR パック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -29,9 +27,6 @@ Procedural **3D Polyhedral Experience Crystal Entity & Emissive PBR Overlay (`Mi
 | :--- | :--- |
 | **`Mifjpn-3D-Exp-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 3D polyhedral experience orb PBR resource pack |
 | `Mifjpn-3D-Exp-Bedrock/` | Unpacked 3D `.geo.json`, `xp_orb.entity.json`, animations, render controller, PBR textures & `pack_icon.png` |
-| `exp_solver.py` | Noise perturbation, Gaussian kernel & DirectX (`-Y`) normal/MER serializer |
-| `exp_assets.py` | 3D crystal UV atlas, 16-tile fallback orb sheet, jittered polyhedral `.geo.json` & procedural `pack_icon.png` |
-| `build_exp_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
